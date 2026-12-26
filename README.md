@@ -67,7 +67,9 @@ These are learning environments built around sample applications. The production
 
 | Repository | Where to start |
 | --- | --- |
-| [Kubernetes GitOps](https://github.com/subrata055/Production-Grade_GitOps-Driven_Microservices) | Trace a service change through GitHub Actions, Trivy and GHCR. Compare the published image with what Argo CD deploys. |
+| [AWS cross-account migration toolkit](https://github.com/subrata055/aws-cross-account-migration-toolkit) | Preview an S3 transfer, verify copied bytes and rehearse PostgreSQL dump and restore with synthetic data. [Tests](https://github.com/subrata055/aws-cross-account-migration-toolkit/actions/workflows/validate.yml) |
+| [Kubernetes troubleshooting lab](https://github.com/subrata055/kubernetes-production-troubleshooting) | Reproduce eight failure patterns on a disposable kind cluster. Inspect a failed rollout, an OOM kill or a proxy 502 and verify recovery. [Runbook](https://github.com/subrata055/kubernetes-production-troubleshooting#incident-runbook) |
+| [Kubernetes GitOps](https://github.com/subrata055/Production-Grade_GitOps-Driven_Microservices) | Trace a service change through GitHub Actions, Trivy and GHCR. Review the Helm chart and manual Argo CD promotion steps. |
 | [Amazon EKS with Terraform](https://github.com/subrata055/eks-terraform) | Follow a request from the load balancer to an NGINX pod on private Spot workers. Review the network and cost trade-offs. |
 | [Three-tier DevSecOps](https://github.com/subrata055/3-Tier-DevSecOps-Mega-Project) | Inspect Jenkins quality gates and check Kubernetes routing from Ingress to React, Node.js and MySQL. |
 
